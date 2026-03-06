@@ -1,0 +1,26 @@
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Build
+target/
+build/
+out/
+.gradle/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Secret config files
+application-secret.properties
+ADMIN_DiDong/demo/src/main/resources/application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
